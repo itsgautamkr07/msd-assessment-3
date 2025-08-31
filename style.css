@@ -1,0 +1,129 @@
+/* Base styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to bottom right, #e6f0ff, #f9f9f9);
+  transition: background 0.5s ease;
+}
+
+/* Header */
+header {
+  background-color: #004b91;
+  color: #fff;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s ease;
+}
+
+header:hover {
+  background-color: #0062cc;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  animation: fadeInDown 1s ease-out;
+}
+
+/* Navigation */
+nav {
+  margin-top: 10px;
+}
+
+nav ul {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #ffe600;
+  transform: scale(1.1);
+}
+
+nav ul.primary-nav {
+  background: #007bff;
+  padding: 12px 0;
+  animation: slideInLeft 0.8s ease;
+}
+
+nav ul.secondary-nav {
+  background: #0062cc;
+  padding: 10px;
+  font-size: 14px;
+  animation: slideInRight 0.8s ease;
+}
+
+/* Main content */
+main {
+  padding: 50px 20px;
+  background-color: #f4f4f4;
+  text-align: center;
+  animation: fadeIn 1s ease-in;
+}
+
+/* Auth buttons */
+.auth-buttons .btn {
+  margin: 10px;
+  padding: 12px 25px;
+  background-color: #004b91;
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  display: inline-block;
+  box-shadow: 0 4px 12px rgba(0, 75, 145, 0.3);
+}
+
+.auth-buttons .btn:hover {
+  background-color: #007bff;
+  transform: translateY(-3px);
+}
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 14px;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes fadeInDown {
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideInLeft {
+  0% { opacity: 0; transform: translateX(-100%); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideInRight {
+  0% { opacity: 0; transform: translateX(100%); }
+  100% { opacity: 1; transform: translateX(0); }
+}
